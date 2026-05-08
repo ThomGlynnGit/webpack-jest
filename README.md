@@ -1,3 +1,6 @@
-# webpack-template
+# webpack-jest
 
-A template for webpack based repositories.
+A template for js projects, with the following dependencies set up:
+- Webpack
+- Jest
+- Babel
